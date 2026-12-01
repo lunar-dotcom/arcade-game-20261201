@@ -1,0 +1,40 @@
+/* LUMEN DRIFT — page chrome around the canvas. The game itself draws
+   everything on one canvas; this file only centres it on a dark page. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05030f;
+  color: #f4f1ff;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+canvas {
+  width: min(96vw, 960px);
+  height: auto;
+  aspect-ratio: 960 / 640;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(120, 70, 255, 0.35), 0 0 0 1px rgba(180, 140, 255, 0.35);
+  cursor: crosshair;
+  background: #0b0620;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #b9aede;
+  text-align: center;
+}
